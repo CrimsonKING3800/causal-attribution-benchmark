@@ -32,15 +32,17 @@ If the prediction had remained at 98%, maybe the model was relying on something 
 
 ## Proposed benchmark:
 
-1. Generate explanations using attention maps and gradient saliency
-2. Identify which image regions those explanations claim are important
-3. interfare on those regions (remove/mask/modify)
+Translating this same causal test from image regions to **Transformer input tokens**:
+
+1. Generate explanations using attention maps and gradient-based attributions
+2. Identify which input tokens those explanations claim are important
+3. Interfere on those tokens (ablate/mask/patch)
 4. Measure change in model's prediction
 5. Compare the explanation's claimed importance against the measured causal influence
 
 **The fundamental research question is:**
 
-Does the region that an explanation says the model relied on actually have a causal effect on the model's output?
+Do the input tokens (or regions) that an explanation says the model relied on actually have a causal effect on the model's output?
 
 ## What was done?
 
