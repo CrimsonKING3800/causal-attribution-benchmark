@@ -67,7 +67,7 @@ A quantitative interpretability benchmark evaluating _four_ (baseline) token att
 
 ### 1. Token-Level Faithfulness Benchmark
 
-| Task | Method | Spearman $\Vert{}\rho\Vert{}$ (MeanAbl) | Comp@10% (↑) | Comp@30% (↑) | Suff@30% (↓) | Sink (Pos 0) % | Delimiters % | Task-Critical % |
+| Task | Method | Spearman $\lvert \rho \rvert$ (MeanAbl) | Comp@10% (↑) | Comp@30% (↑) | Suff@30% (↓) | Sink (Pos 0) % | Delimiters % | Task-Critical % |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **IOI** ($N=500$) | *Causal Oracle (MeanAbl)* | *1.000* | *+8.690* | *+8.205* | *+3.424* | *2.9%* | *2.5%* | *51.4%* |
 | | **Integrated Gradients** | +0.266 ± 0.272 | **+4.735** | +7.637 | **+0.714** | **3.8%** | **5.3%** | **38.1%** |
