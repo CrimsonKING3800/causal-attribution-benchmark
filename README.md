@@ -9,7 +9,7 @@ Let's understand this with an example.
 
 ### **Consider an image classification model:**
 
-<img src="https://images.openai.com/static-rsc-4/xB64jPX1PNnjGM3NLWNFS12n5zMhSDQN7INU7LwrJDtLBWJf6kT0aJzlXpCJCbFc7Qu4Od-Lp77U5Aozl35XUrLjSN0E-59iqaFb1jgR_DauNLiHWgdCXx8H3zlty01sp9iZjyqhSPQ67Huk-ikKqy68nKy4iVRqVbglBnAQLMI?purpose=inline" width="250" />
+<img src="assets/dog_original.jpg" width="250" />
 
 > Prediction: Dog (98%)
 
@@ -26,7 +26,7 @@ We interfare on the input and observe what happens to the prediction.
 
 | **Original image** Dog: 98%  | **Face removed**  Dog: 35% |
 |-----|-----|
-| ![Face](https://images.openai.com/static-rsc-4/xB64jPX1PNnjGM3NLWNFS12n5zMhSDQN7INU7LwrJDtLBWJf6kT0aJzlXpCJCbFc7Qu4Od-Lp77U5Aozl35XUrLjSN0E-59iqaFb1jgR_DauNLiHWgdCXx8H3zlty01sp9iZjyqhSPQ67Huk-ikKqy68nKy4iVRqVbglBnAQLMI?purpose=inline) | ![No face](https://images.openai.com/static-rsc-4/Eeea_DceOQm9yPYIG0ShB1UGaF609e49wILIBYIlYyJ-sw5lZHD6jmrXwkIoEpCaFJ5wc-T9zD372EqeBFXZ9y2W-Au5rqkCZyDv_ivTRm56Y95TWE9-s2Cmv6Aoul36fEYYDI5Bhv0KCF2re2yJv7W0egzE1D8EgzRh1b-hDFJ7LcHseWUfAsGwMe5d782c?purpose=inline) |
+| ![Face](assets/dog_original.jpg) | ![No face](assets/dog_masked.jpg) |
 
 If the prediction had remained at 98%, maybe the model was relying on something else (such as the background/body/paws...)
 
